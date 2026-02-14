@@ -18,5 +18,8 @@ translator = "translator.cli:main"
 [tool.setuptools]
 package-dir = {"" = "src"}
 
+[tool.setuptools.packages.find]
+where = ["src"]
+
 [tool.setuptools.package-data]
 translator = ["static/**/*", "templates/*"]
