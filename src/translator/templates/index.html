@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Translator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <div class="app-layout">
+        <aside class="history-sidebar">
+            <div class="sidebar-header">
+                <h2>Recent Translations</h2>
+            </div>
+            <div id="history-container" class="history-list">
+                <!-- History items will be injected here -->
+                <p class="placeholder">No history yet</p>
+            </div>
+        </aside>
+
+        <div class="container main-content">
+            <header>
+                <h1>AI Translator</h1>
+                <p class="subtitle">Translate text seamlessly between languages.</p>
+            </header>
+
+            <main>
+                <div class="lang-selection">
+                    <div class="form-group">
+                        <label for="source-lang">From</label>
+                        <select id="source-lang"></select>
+                    </div>
+
+                    <button id="swap-languages" class="swap-btn" title="Swap Languages">⇄</button>
+
+                    <div class="form-group">
+                        <label for="target-lang">To</label>
+                        <select id="target-lang"></select>
+                    </div>
+                </div>
+
+                <div class="input-section">
+                    <textarea id="source-text" placeholder="Enter text to translate..."></textarea>
+                </div>
+
+                <div class="action-section">
+                    <button id="translate-btn" class="primary-btn">
+                        <span>Translate</span>
+                    </button>
+                </div>
+
+                <div class="output-section">
+                    <div id="result-container">
+                        <span class="placeholder">Translation will appear here...</span>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <div id="error-toast" class="toast"></div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+
+</html>

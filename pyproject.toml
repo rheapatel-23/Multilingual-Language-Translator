@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multilingual-language-translator"
+version = "0.1.0"
+description = "A professional Flask-based translation app with real API integration, persistent history, and Docker support."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [ { name = "Rhea" } ]
+dependencies = ["requests>=2.28", "Flask>=3.0", "gunicorn>=21.2", "flask-limiter>=3.5"]
+
+[project.scripts]
+translator = "translator.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.package-data]
+translator = ["static/**/*", "templates/*"]

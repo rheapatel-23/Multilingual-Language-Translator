@@ -1,0 +1,31 @@
+Metadata-Version: 2.4
+Name: multilingual-language-translator
+Version: 0.1.0
+Summary: Minimal CLI for translating text using LibreTranslate-compatible APIs.
+Author: Your Name
+License: MIT
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: requests>=2.28
+Requires-Dist: Flask>=3.0
+
+# Multilingual Language Translator
+
+Minimal Python CLI to translate text using the LibreTranslate API.
+
+Quick start
+
+1. Create a virtual environment and install dependencies:
+
+```bash
+python -m venv .venv
+# Activate (Windows)
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+2. Run the CLI:
+
+```bash
+python -m translator --text "Hello, world" --target es
+```

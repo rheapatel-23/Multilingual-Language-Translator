@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+dist/
+build/
+.env
+translations.db
+docker-compose.override.yml
